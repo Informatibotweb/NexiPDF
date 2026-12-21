@@ -55,7 +55,7 @@
   <a href="#get-started">Get started</a> ·
   <a href="#whats-next">What's next</a> ·
   <a href="#downloads">Downloads</a> ·
-  <a href="#the-crafting-apps">Crafting Apps</a>
+  <a href="#nexioffice">NexiOffice</a>
 </p>
 
 ---
@@ -553,59 +553,18 @@ Current prebuilt FreeBSD release packages require FreeBSD 15.1 or later. They ar
 
 ---
 
-## The Crafting Apps
+## NexiOffice
 
-NexiPDF is one of the **Crafting Apps**: free, open-source creative tools from the
-[Nexiquar](https://nexicloud.netlify.app/nexioffice.html?app=nexipdf) team, each written from scratch in Rust and each able to
-stand on its own.
+**NexiOffice** è la suite ufficio di **Nexiquar**: quattro app libere e open source.
 
-| | App | What it's for | Code | Learn more |
-|:-:|---|---|---|---|
-| <img src="https://raw.githubusercontent.com/storytold/photocraft/main/assets/app-icon/hicolor/64x64/apps/app.nexiquar.photocraft.png" alt="" width="32" height="32"> | **PhotoCraft** | Image editing: layers, masks, type and real PSD files | [GitHub](https://github.com/storytold/photocraft) | [Website](https://nexicloud.netlify.app/nexioffice.html?app=nexipdfapps/photocraft) |
-| <img src="https://raw.githubusercontent.com/storytold/vectorcraft/main/assets/app-icon/hicolor/64x64/apps/app.nexiquar.vectorcraft.png" alt="" width="32" height="32"> | **VectorCraft** | Vector illustration | [GitHub](https://github.com/storytold/vectorcraft) | [Website](https://nexicloud.netlify.app/nexioffice.html?app=nexipdfapps/vectorcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/filmcraft/main/assets/app-icon/hicolor/64x64/apps/app.nexiquar.filmcraft.png" alt="" width="32" height="32"> | **FilmCraft** | Video editing, color and sound | [GitHub](https://github.com/storytold/filmcraft) | [Website](https://nexicloud.netlify.app/nexioffice.html?app=nexipdfapps/filmcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/lightcraft/main/assets/app-icon/hicolor/64x64/apps/app.nexiquar.lightcraft.png" alt="" width="32" height="32"> | **LightCraft** | Photo library and raw development | [GitHub](https://github.com/storytold/lightcraft) | [Website](https://nexicloud.netlify.app/nexioffice.html?app=nexipdfapps/lightcraft) |
-| <img src="https://raw.githubusercontent.com/Informatibotweb/NexiPDF/main/assets/app-icon/hicolor/64x64/apps/app.nexiquar.nexipdf.png" alt="" width="32" height="32"> | **NexiPDF** | Reading, organizing and protecting PDFs | [GitHub](https://github.com/Informatibotweb/NexiPDF) | [Website](https://nexicloud.netlify.app/nexioffice.html?app=nexipdf) |
-| <img src="https://raw.githubusercontent.com/storytold/effectcraft/main/assets/app-icon/hicolor/64x64/apps/app.nexiquar.effectcraft.png" alt="" width="32" height="32"> | **EffectCraft** | Motion graphics and visual effects | [GitHub](https://github.com/storytold/effectcraft) | [Website](https://nexicloud.netlify.app/nexioffice.html?app=nexipdfapps/effectcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/designcraft/main/assets/app-icon/hicolor/64x64/apps/app.nexiquar.designcraft.png" alt="" width="32" height="32"> | **DesignCraft** | Page layout and publishing | [GitHub](https://github.com/storytold/designcraft) | [Website](https://nexicloud.netlify.app/nexioffice.html?app=nexipdfapps/designcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/figcraft/main/assets/app-icon/hicolor/64x64/apps/app.nexiquar.figcraft.png" alt="" width="32" height="32"> | **FigCraft** | Interface design and prototyping | [GitHub](https://github.com/storytold/figcraft) | [Website](https://nexicloud.netlify.app/nexioffice.html?app=nexipdfapps/figcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/wordcraft/main/assets/app-icon/hicolor/64x64/apps/app.nexiquar.wordcraft.png" alt="" width="32" height="32"> | **WordCraft** | Word processing and documents | [GitHub](https://github.com/storytold/wordcraft) | [Website](https://nexicloud.netlify.app/nexioffice.html?app=nexipdfapps/wordcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/soundcraft/main/assets/app-icon/hicolor/64x64/apps/app.nexiquar.soundcraft.png" alt="" width="32" height="32"> | **SoundCraft** | Audio recording and editing | [GitHub](https://github.com/storytold/soundcraft) | [Website](https://nexicloud.netlify.app/nexioffice.html?app=nexipdfapps/soundcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/deckcraft/main/assets/app-icon/hicolor/64x64/apps/app.nexiquar.deckcraft.png" alt="" width="32" height="32"> | **DeckCraft** | Presentations and slide decks | [GitHub](https://github.com/storytold/deckcraft) | [Website](https://nexicloud.netlify.app/nexioffice.html?app=nexipdfapps/deckcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/cadcraft/main/assets/app-icon/hicolor/64x64/apps/app.nexiquar.cadcraft.png" alt="" width="32" height="32"> | **CADCraft** | Computer-aided design | [GitHub](https://github.com/storytold/cadcraft) | [Website](https://nexicloud.netlify.app/nexioffice.html?app=nexipdfapps/cadcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/gridcraft/main/assets/app-icon/hicolor/64x64/apps/app.nexiquar.gridcraft.png" alt="" width="32" height="32"> | **GridCraft** | Spreadsheets and data | [GitHub](https://github.com/storytold/gridcraft) | [Website](https://nexicloud.netlify.app/nexioffice.html?app=nexipdfapps/gridcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/texturecraft/main/assets/app-icon/hicolor/64x64/apps/app.nexiquar.texturecraft.png" alt="" width="32" height="32"> | **TextureCraft** | 3D texture painting | [GitHub](https://github.com/storytold/texturecraft) | [Website](https://nexicloud.netlify.app/nexioffice.html?app=nexipdfapps/texturecraft) |
-| <img src="https://raw.githubusercontent.com/storytold/craft-anything/main/assets/app-icon/hicolor/64x64/apps/app.nexiquar.craft-anything.png" alt="" width="32" height="32"> | **Craft Anything** | See how any software works, then build your own | [GitHub](https://github.com/storytold/craft-anything) | [Website](https://nexicloud.netlify.app/nexioffice.html?app=nexipdfapps/craft-anything) |
-| <img src="https://raw.githubusercontent.com/tangency-labs/solidcraft/main/assets/icons/app/linux/exports/hicolor/64x64/apps/io.tangencylabs.solidcraft.png" alt="" width="32" height="32"> | **SolidCraft** | Parametric 3D CAD by Tangency Labs (community app) | [GitHub](https://github.com/tangency-labs/solidcraft) | |
-| <img src="https://raw.githubusercontent.com/storytold/anicraft/main/assets/app-icon/hicolor/64x64/apps/app.nexiquar.anicraft.png" alt="" width="32" height="32"> | **AniCraft** | 2D vector animation | [GitHub: AniCraft](https://github.com/storytold/anicraft) | [Website](https://nexicloud.netlify.app/nexioffice.html?app=nexipdfapps/anicraft) |
-|  | **Nexiquar** | AI-assisted image and video creation | [GitHub: Nexiquar](https://github.com/storytold/nexiquar) | [Website](https://nexicloud.netlify.app/nexioffice.html?app=nexipdf) |
-| <img src="https://raw.githubusercontent.com/storytold/craft-launcher/main/assets/app-icon/hicolor/64x64/apps/app.nexiquar.nexiquar-launcher.png" alt="" width="32" height="32"> | **Nexiquar Launcher** | Discover and install Craft apps | [GitHub: Nexiquar Launcher](https://github.com/storytold/craft-launcher) | [Releases](https://github.com/storytold/craft-launcher/releases) |
-| <img src="https://raw.githubusercontent.com/storytold/fontcraft/main/assets/app-icon/hicolor/64x64/apps/app.nexiquar.fontcraft.png" alt="" width="32" height="32"> | **FontCraft** | Browse, compare and manage fonts | [GitHub: FontCraft](https://github.com/storytold/fontcraft) |  |
-| <img src="https://raw.githubusercontent.com/storytold/loopcraft/main/assets/app-icon/hicolor/64x64/apps/app.nexiquar.loopcraft.png" alt="" width="32" height="32"> | **LoopCraft** | Beats, patterns and songs | [GitHub: LoopCraft](https://github.com/storytold/loopcraft) |  |
-| <img src="https://raw.githubusercontent.com/storytold/materialcraft/main/assets/app-icon/hicolor/64x64/apps/app.nexiquar.materialcraft.png" alt="" width="32" height="32"> | **MaterialCraft** | Procedural materials | [GitHub: MaterialCraft](https://github.com/storytold/materialcraft) | [Website](https://nexicloud.netlify.app/nexioffice.html?app=nexipdfapps/materialcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/stencilcraft/main/assets/app-icon/hicolor/64x64/apps/app.nexiquar.stencilcraft.png" alt="" width="32" height="32"> | **StencilCraft** | Stencil design and cutting preparation | [GitHub: StencilCraft](https://github.com/storytold/stencilcraft) |  |
+| App | A cosa serve | Download |
+|---|---|---|
+| **NexiWord** | Documenti e testi | [GitHub](https://github.com/Informatibotweb/NexiWord/releases/latest) |
+| **NexiDeck** | Presentazioni e slide | [GitHub](https://github.com/Informatibotweb/NexiDeck/releases/latest) |
+| **NexiGrid** | Fogli di calcolo | [GitHub](https://github.com/Informatibotweb/NexiGrid/releases/latest) |
+| **NexiPDF** | Leggere, organizzare e proteggere PDF | [GitHub](https://github.com/Informatibotweb/NexiPDF/releases/latest) |
 
-And [**Nexiquar**](https://nexicloud.netlify.app/nexioffice.html?app=nexipdf) itself, our AI image and video studio for artists who want real control.
-
-<br>
-
-<p align="center">
-</p>
-
-<h3 align="center">Come make things with us</h3>
-
-<p align="center">
-  set type, and people still figuring out what they like to make. Share what you're working on,
-  ask for help, tell us what's broken, or tell us what you wish these tools could do.
-  Whatever your medium and however long you've been at it, you're welcome here.
-</p>
-
-<p align="center">
-  <a href="https://nexicloud.netlify.app/nexioffice.html?app=nexipdf"><b>nexicloud.netlify.app</b></a> ·
-  <a href="https://nexicloud.netlify.app/nexioffice.html?app=nexipdf">nexicloud.netlify.app</a> ·
-  <a href="https://nexicloud.netlify.app/nexioffice.html?app=nexipdfapps">The Crafting Apps</a> ·
-  <a href="https://nexicloud.netlify.app/nexioffice.html?app=nexipdf">NexiPDF</a>
-</p>
+Documenti cloud e invio a Quar AI: [NexiOffice su NexiCloud](https://nexicloud.netlify.app/nexioffice.html).
 
 ---
 
