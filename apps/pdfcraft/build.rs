@@ -26,8 +26,8 @@ fn main() {
     println!("cargo:rerun-if-changed=build.rs");
     println!("cargo:rerun-if-changed=src/build_channel.rs");
     println!("cargo:rerun-if-changed=../../assets/app-icon/nexipdf.ico");
-    println!("cargo:rerun-if-changed=../../assets/app-icon/pdfcraft-nightly.ico");
-    println!("cargo:rerun-if-changed=../../assets/app-icon/pdfcraft-document.ico");
+    println!("cargo:rerun-if-changed=../../assets/app-icon/nexipdf-nightly.ico");
+    println!("cargo:rerun-if-changed=../../assets/app-icon/nexipdf-document.ico");
     println!("cargo:rerun-if-changed=src/windows_manifest.rs");
     println!("cargo:rerun-if-env-changed=NEXIPDF_REQUIRE_WINRES");
     println!("cargo:rerun-if-env-changed=NEXIPDF_BUILD_SHA");
@@ -80,7 +80,7 @@ fn main() {
         // The Launcher verifies the PE ProductVersion against the exact feed identity, not FileVersion.
         res.set("ProductVersion", &built_version);
     } else {
-        res.set_icon_with_id("../../assets/app-icon/pdfcraft-document.ico", "2");
+        res.set_icon_with_id("../../assets/app-icon/nexipdf-document.ico", "2");
     }
     if let Err(e) = res.compile() {
         if std::env::var_os("NEXIPDF_REQUIRE_WINRES").is_some() {
