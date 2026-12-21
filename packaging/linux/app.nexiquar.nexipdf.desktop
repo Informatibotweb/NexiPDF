@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=NexiPDF
+GenericName=PDF Editor
+Comment=Read, organize, combine, split and secure PDFs
+Exec=nexipdf %U
+TryExec=nexipdf
+Icon=app.nexiquar.nexipdf
+Terminal=false
+StartupNotify=true
+StartupWMClass=app.nexiquar.nexipdf
+Categories=Office;Viewer;
+Keywords=pdf;viewer;editor;annotate;sign;forms;merge;split;
+MimeType=application/pdf;
