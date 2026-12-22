@@ -481,7 +481,7 @@ pub const COMMANDS: &[CommandSpec] = &[
     c("prepress.hairlines", "Fix hairlines…", None, None, Modification, "minus"),
     c("page.properties", "Page properties…", PAGES, None, Modification, "info"),
     c("help.shortcuts", "Keyboard shortcuts", HELP, None, Nothing, "circle-help"),
-    c("help.discord", "Join the Nexiquar Discord", HELP, None, Nothing, "messages-square"),
+    c("help.discord", "Nexiquar", HELP, None, Nothing, "messages-square"),
     c("help.app_page", "NexiPDF web page", HELP, None, Nothing, "globe"),
     c("help.github", "NexiPDF on GitHub", HELP, None, Nothing, "code-xml"),
     c("help.website", "Nexiquar website", HELP, None, Nothing, "open"),
